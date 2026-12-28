@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Trajets depuis Brazzaville</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+  <a href="../index.html" class="logo">Congo Express</a>
+  <nav>
+    <ul class="menu">
+      <li><a href="../index.html">Accueil</a></li>
+      <li><a href="trajets.html">Trajets</a></li>
+      <li><a href="tarifs.html">Tarifs</a></li>
+      <li><a href="reserver.html">Réserver</a></li>
+    </ul>
+  </nav>
+</header>
+
+  <h1>Partir de Brazzaville</h1>
+  <p>Choisis ta ville de destination :</p>
+
+  <select id="ville">
+    <option value="Pointe-Noire">Pointe-Noire</option>
+    <option value="Dolisie">Dolisie</option>
+    <option value="Nkayi">Nkayi</option>
+    <option value="Mindouli">Mindouli</option>
+    <option value="Kinkala">Kinkala</option>
+   
+  </select>
+
+  <button onclick="afficherTrajet()">Voir le trajet</button>
+
+  <div id="resultat"></div>
+
+  <script>
+    const trajets = {
+      "Kinkala": ["Brazzaville → Kinkala", 75],
+      "Mindouli": ["Brazzaville → Kinkala → Mindouli", 215],
+      "Nkayi": ["Brazzaville → Kinkala → Madingou → Nkayi", 270],
+      "Dolisie": ["Brazzaville → Kinkala → Madingou → Nkayi → Dolisie", 365],
+      "Pointe-Noire": ["Brazzaville → Kinkala → Madingou → Nkayi → Dolisie → Pointe-Noire", 535],
+     
+    };
+
+    function afficherTrajet() {
+      const ville = document.getElementById("ville").value;
+      const trajet = trajets[ville];
+
+      document.getElementById("resultat").innerHTML =
+        "<strong>Trajet :</strong><br>" + trajet[0] +
+        "<br><br><strong>Distance :</strong> environ " + trajet[1] + " km";
+    }
+  </script>
+
+</body>
+</html>
