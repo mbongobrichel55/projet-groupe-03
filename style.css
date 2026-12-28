@@ -268,3 +268,28 @@ header {
   object-fit: contain;
   border-radius: 50%;
 }
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 40px;
+}
+
+.site-header .brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.site-header .nav {
+  display: flex;
+  gap: 25px;
+  margin-left: auto;
+}
+
+.site-header .nav a {
+  text-decoration: none;
+  color: #123524;
+  font-weight: 600;
+}
