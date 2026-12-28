@@ -239,3 +239,26 @@ header {
     font-size: 24px;
   }
 }
+.hero-info {
+  background-color: white;
+  color: #12352b;
+  padding: 35px 0;
+}
+
+.hero-info .eyebrow {
+  color: #0a7a5c;
+  font-weight: bold;
+}
+
+.hero-info .lead {
+  color: #333;
+  max-width: 700px;
+}
+
+.hero-info .stats {
+  background-color: #eef6f2;
+  border-radius: 15px;
+  padding: 20px;
+  margin-top: 25px;
+  color: #12352b;
+}
