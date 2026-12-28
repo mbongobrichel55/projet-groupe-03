@@ -268,3 +268,27 @@ header {
   object-fit: contain;
   border-radius: 50%;
 }
+.hero {
+  height: auto;
+  min-height: auto;
+  padding-bottom: 60px;
+}
+
+.hero-info {
+  position: static;
+  margin-top: 30px;
+}
+
+section {
+  position: static;
+  margin-top: 60px;
+  margin-bottom: 60px;
+  line-height: 1.6;
+}
+
+footer {
+  position: static;
+  margin-top: 80px;
+  padding: 40px;
+  line-height: 1.6;
+}
