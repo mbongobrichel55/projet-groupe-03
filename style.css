@@ -357,3 +357,8 @@ form .btn {
   object-fit:cover;
   border-radius:12px;
 }
+.hero{
+  background-image:linear-gradient(rgba(0,60,40,.55),rgba(0,60,40,.55)),url("images/fond.png");
+  background-size:cover;
+  background-position:center;
+}
