@@ -362,3 +362,11 @@ form .btn {
   background-size:cover;
   background-position:center;
 }
+.hero{
+  background-color:#0b6b4f;
+  background-image:linear-gradient(rgba(8,76,56,.55),rgba(8,76,56,.55)),url("images/fond.png"),url("images/MBN.png"),url("images/mbn.png"),url("images/bus.png"),url("images/fond.jpg"),url("images/MBN.jpg");
+  background-size:cover;
+  background-position:center;
+  color:#fff;
+}
+.hero h1{color:#fff;}
