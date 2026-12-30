@@ -351,3 +351,9 @@ form .btn {
 .hero p {
   color:white;
 } 
+.brand img{
+  width:48px;
+  height:48px;
+  object-fit:cover;
+  border-radius:12px;
+}
