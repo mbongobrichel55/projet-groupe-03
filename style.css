@@ -357,3 +357,12 @@ header img, .logo img {
   height: 55px !important;
   object-fit: contain;
 }
+.hero {
+  min-height: 88vh;
+  background-size: cover !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+}
+.hero .lead, .hero .stats, .hero .stats strong, .hero .stats span {
+  color: white !important;
+}
