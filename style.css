@@ -347,3 +347,8 @@ form .btn {
   color: white;
 }
 .hero h1 { color: white; }
+header img, .logo img {
+  width: 55px !important;
+  height: 55px !important;
+  object-fit: contain;
+}
