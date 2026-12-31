@@ -89,7 +89,11 @@ nav a:hover,nav a:focus{color:var(--amber)}
 .hero{background:linear-gradient(rgba(6,37,33,.82),rgba(11,59,53,.82)),url("MBN.png") center/cover no-repeat;
   color:#fff;
   padding:56px 0 64px}
-.hero{min-height:88vh;display:flex;align-items:center}header nav a{color:#ffb26b !important;font-weight:700}.eyebrow{display:inline-block;
+.hero{min-height:88vh;display:flex;align-items:center}header nav a{color:#ffb26b !important;font-weight:700}.menu{display:flex;gap:24px;list-style:none}
+.menu a{color:#ffb26b;text-decoration:none;font-weight:700}
+#ville{padding:12px;border:2px solid #ffb26b;border-radius:10px;font-size:16px}
+button[onclick]{background:#ffb26b;color:white;border:none;padding:12px 20px;border-radius:10px;font-weight:700;cursor:pointer}
+#resultat{margin-top:20px;font-weight:700;color:#0a7a5c}.eyebrow{display:inline-block;
   padding:5px 12px;
   border-radius:999px;
   background:rgba(255,255,255,.12);
