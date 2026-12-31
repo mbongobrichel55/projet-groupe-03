@@ -352,3 +352,8 @@ header img, .logo img {
   height: 55px !important;
   object-fit: contain;
 }
+header img, .logo img {
+  width: 55px !important;
+  height: 55px !important;
+  object-fit: contain;
+}
