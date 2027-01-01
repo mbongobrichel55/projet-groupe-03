@@ -375,3 +375,4 @@ header img, .logo img {
 }
 
 body{background-color:#e8dcc3}
+nav a{background:#e67e22;color:#fff!important;padding:10px 20px;border-radius:25px;margin:5px;display:inline-block;text-decoration:none}
